@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibey Gifting - Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo-section">
+                    <div class="logo-circle">
+                        <div class="gift-icon">🎁</div>
+                    </div>
+                    <span class="logo-text">Vibey Gifting</span>
+                </a>
+                <nav class="nav-menu">
+                    <a href="index.html">Home</a>
+                    <a href="categories.html">Categories</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="blogs.html">Blogs</a>
+                    <a href="contact.html">Contact us</a>
+                    <a href="about.html">About us</a>
+                </nav>
+                <div class="header-icons">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search">
+                        <span class="search-icon">🔍</span>
+                    </div>
+                    <div class="user-menu-container">
+                        <img style="width: 40px; height: 40px; border-radius: 50%;" src="image/Photo by Clem Onojeghuo.png" alt="">
+                        <div class="user-dropdown" id="userDropdown">
+                            <div class="user-profile-header">
+                                <div class="user-profile-pic">👤</div>
+                            </div>
+                            <h3 class="dropdown-title">My Accounts</h3>
+                            <div class="dropdown-separator"></div>
+                            <div class="dropdown-menu-items">
+                                <a href="#" class="dropdown-item">Account Information</a>
+                                <a href="#" class="dropdown-item">My order</a>
+                                <a href="track-order.html" class="dropdown-item">Tracking order</a>
+                                <a href="#" class="dropdown-item">Password Manager</a>
+                                <a href="#" class="dropdown-item">Logout</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="icon-btn heart-icon">❤️</div>
+                    <div class="icon-btn cart-icon">
+                        🛒
+                        <span class="cart-count">1</span>
+                    </div>
+                    <div class="icon-btn bell-icon">🔔</div>
+                </div>
+                <div class="mobile-menu-toggle">☰</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+        <div class="container">
+            <div class="cart-layout">
+                <!-- Left Column - Product List -->
+                <div class="cart-products">
+                    <div class="cart-table-header">
+                        <div class="header-cell">Product</div>
+                        <div class="header-cell">Names</div>
+                        <div class="header-cell">Quantity</div>
+                    </div>
+                    
+                    <div class="cart-item">
+                        <div class="cart-item-image">
+                            <div class="product-frame-display">
+                                <div class="frame-photo">👩</div>
+                                <div class="frame-photo">👶</div>
+                                <div class="frame-birthday-text">Happy Mother's Day</div>
+                                <div class="frame-plant">🌱</div>
+                            </div>
+                        </div>
+                        <div class="cart-item-details">
+                            <h3>The Picture Frame set</h3>
+                        </div>
+                        <div class="cart-item-quantity">
+                            <button class="qty-btn minus">-</button>
+                            <input type="number" value="1" min="1" class="qty-input">
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                        <div class="cart-item-price">₹1000</div>
+                    </div>
+
+                    <div class="coupon-section">
+                        <input type="text" placeholder="Coupencode" class="coupon-input">
+                        <button class="btn btn-apply-coupon">Apply coupen</button>
+                    </div>
+
+                    <div class="clear-cart">
+                        <span class="clear-line"></span>
+                        <a href="#" class="clear-link">Clear Shopping cart</a>
+                        <span class="clear-line"></span>
+                    </div>
+                </div>
+
+                <!-- Right Column - Order Summary -->
+                <div class="order-summary-card">
+                    <h2 class="summary-title">Order Summary</h2>
+                    <div class="summary-row">
+                        <span>Items:</span>
+                        <span>1</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span>Rs.1200</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping:</span>
+                        <span>Rs.00.0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Taxes:</span>
+                        <span>Rs.00.0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Coupen Discount:</span>
+                        <span>Rs.200</span>
+                    </div>
+                    <div class="summary-row total-row">
+                        <span>Total:</span>
+                        <span class="total-price">₹1000</span>
+                    </div>
+                    <button class="btn btn-checkout" onclick="window.location.href='checkout.html'">Proceed to Checkout</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-circle">
+                        <div class="gift-icon">🎁</div>
+                    </div>
+                    <span class="logo-text">Vibey Gifting</span>
+                </div>
+                <div class="footer-columns">
+                    <div class="footer-column">
+                        <h4>Customer service</h4>
+                        <ul>
+                            <li><a href="#">My Account</a></li>
+                            <li><a href="#">Checkup</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Return</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="about.html">About us</a></li>
+                            <li><a href="blogs.html">Blogs</a></li>
+                            <li><a href="contact.html">Contact us</a></li>
+                            <li><a href="#">Career</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Our Information</h4>
+                        <ul>
+                            <li><a href="#">Privacy</a></li>
+                            <li><a href="#">Terms & Condition</a></li>
+                            <li><a href="#">Customer Feed back</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contact Details</h4>
+                        <ul>
+                            <li>Mobile: 123-456-789</li>
+                            <li>Email_Vibeygif@gmail.com</li>
+                            <li>Address : 12,,north city-001</li>
+                        </ul>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon">💬</a>
+                            <a href="#" class="social-icon">📘</a>
+                            <a href="#" class="social-icon">📷</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Giftey. co. All rights reserved.</p>
+                <p>Terms & Conditions | Privacy Policy</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

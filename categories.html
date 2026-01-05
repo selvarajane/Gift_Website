@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibey Gift - Categories</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo-section">
+                    <div class="logo-circle">
+                        <div class="gift-icon">🎁</div>
+                    </div>
+                    <span class="logo-text">Vibey Gift</span>
+                </a>
+                <nav class="nav-menu">
+                    <a href="index.html">Home</a>
+                    <a href="categories.html" class="active">Categories</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="blogs.html">Blogs</a>
+                    <a href="contact.html">Contact us</a>
+                    <a href="about.html">About us</a>
+                </nav>
+                <div class="header-icons">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search">
+                        <span class="search-icon">🔍</span>
+                    </div>
+                    <div class="user-menu-container">
+                        <img style="width: 40px; height: 40px; border-radius: 50%;" src="image/Photo by Clem Onojeghuo.png" alt="">
+                        <div class="user-dropdown" id="userDropdown">
+                            <div class="user-profile-header">
+                                <div class="user-profile-pic">👤</div>
+                            </div>
+                            <h3 class="dropdown-title">My Accounts</h3>
+                            <div class="dropdown-separator"></div>
+                            <div class="dropdown-menu-items">
+                                <a href="#" class="dropdown-item">Account Information</a>
+                                <a href="#" class="dropdown-item">My order</a>
+                                <a href="track-order.html" class="dropdown-item">Tracking order</a>
+                                <a href="#" class="dropdown-item">Password Manager</a>
+                                <a href="#" class="dropdown-item">Logout</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="icon-btn heart-icon">❤️</div>
+                    <div class="icon-btn cart-icon">
+                        🛒
+                        <span class="cart-count">0</span>
+                    </div>
+                </div>
+                <div class="mobile-menu-toggle">☰</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="categories-hero">
+        <div class="container">
+            <div class="hero-banner-grid">
+                <div class="hero-banner-item">
+                    <div class="golden-gift-box">🎁</div>
+                    <div class="banner-text">Golden Gift Box</div>
+                </div>
+                <div class="hero-banner-item">
+                    <div class="mug-display-banner">
+                        <div class="mug-icon">☕</div>
+                        <div class="mug-names">
+                            <div>MADELYN</div>
+                            <div>RYDER</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-banner-item">
+                    <div class="photo-plaque">
+                        <div class="photo-grid">📷📷📷<br>📷📷📷<br>📷📷📷</div>
+                        <div class="plaque-text">Simple & Sweet<br>09.12.2024</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section">
+        <div class="container">
+            <h2 class="section-title">categories</h2>
+            
+            <!-- Filter Section -->
+            <div class="filter-section">
+                <h3 class="filter-heading">Filter section</h3>
+                <div class="filters-container">
+                    <div class="filter-box">
+                        <div class="filter-header" onclick="toggleFilter(this)">
+                            <h4 class="filter-label">Occasion</h4>
+                            <span class="filter-arrow">▼</span>
+                        </div>
+                        <div class="filter-options">
+                            <label class="filter-checkbox-label">
+                                <input type="checkbox" name="occasion" value="birthday">
+                                <span>Birthday</span>
+                            </label>
+                            <label class="filter-checkbox-label">
+                                <input type="checkbox" name="occasion" value="anniversary">
+                                <span>Anniversary</span>
+                            </label>
+                            <label class="filter-checkbox-label">
+                                <input type="checkbox" name="occasion" value="wedding">
+                                <span>Wedding</span>
+                            </label>
+                            <label class="filter-checkbox-label">
+                                <input type="checkbox" name="occasion" value="engagement">
+                                <span>Engagement</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="filter-box">
+                        <div class="filter-header" onclick="toggleFilter(this)">
+                            <h4 class="filter-label">Gift type</h4>
+                            <span class="filter-arrow">▼</span>
+                        </div>
+                        <div class="filter-options">
+                            <label class="filter-checkbox-label">
+                                <input type="checkbox" name="gift-type" value="personalized">
+                                <span>Personalized</span>
+                            </label>
+                            <label class="filter-checkbox-label">
+                                <input type="checkbox" name="gift-type" value="home-decor">
+                                <span>Home Decor</span>
+                            </label>
+                            <label class="filter-checkbox-label">
+                                <input type="checkbox" name="gift-type" value="tech">
+                                <span>Tech Gadgets</span>
+                            </label>
+                            <label class="filter-checkbox-label">
+                                <input type="checkbox" name="gift-type" value="toys">
+                                <span>Toys & Games</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="filter-box">
+                        <div class="filter-header" onclick="toggleFilter(this)">
+                            <h4 class="filter-label">Price type</h4>
+                            <span class="filter-arrow">▼</span>
+                        </div>
+                        <div class="filter-options">
+                            <label class="filter-checkbox-label">
+                                <input type="checkbox" name="price" value="under-10">
+                                <span>Under $10</span>
+                            </label>
+                            <label class="filter-checkbox-label">
+                                <input type="checkbox" name="price" value="10-25">
+                                <span>$10-$25</span>
+                            </label>
+                            <label class="filter-checkbox-label">
+                                <input type="checkbox" name="price" value="25-50">
+                                <span>$25-$50</span>
+                            </label>
+                            <label class="filter-checkbox-label">
+                                <input type="checkbox" name="price" value="over-200">
+                                <span>Over $200</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="filter-box">
+                        <div class="filter-header" onclick="toggleFilter(this)">
+                            <h4 class="filter-label">Delivery</h4>
+                            <span class="filter-arrow">▼</span>
+                        </div>
+                        <div class="filter-options">
+                            <label class="filter-checkbox-label">
+                                <input type="checkbox" name="delivery" value="same-day">
+                                <span>Same-Day</span>
+                            </label>
+                            <label class="filter-checkbox-label">
+                                <input type="checkbox" name="delivery" value="next-day">
+                                <span>Next-Day</span>
+                            </label>
+                            <label class="filter-checkbox-label">
+                                <input type="checkbox" name="delivery" value="scheduled">
+                                <span>Scheduled</span>
+                            </label>
+                            <label class="filter-checkbox-label">
+                                <input type="checkbox" name="delivery" value="express">
+                                <span>Express</span>
+                            </label>
+                        </div>
+                    </div>
+                    <button class="btn btn-explore">Explore now</button>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid categories-grid">
+                <div class="product-card">
+                    <div class="product-badge">NEW</div>
+                    <div class="product-image">
+                        <img src="image/image 10.png" alt="The Picture Cup set">
+                    </div>
+                    <h3>The Picture Cup set</h3>
+                    <p class="price">Rs 1000 For Package</p>
+                    <div class="product-buttons">
+                        <button class="btn btn-shop" onclick="window.location.href='cart.html'">Shop now</button>
+                        <button class="btn btn-customize">Customize</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">NEW</div>
+                    <div class="product-image">
+                        <img src="image/image 20.png" alt="Tech Gadgets">
+                    </div>
+                    <h3>Tech Gadgets</h3>
+                    <p class="price">Rs 1000 For Package</p>
+                    <div class="product-buttons">
+                        <button class="btn btn-shop" onclick="window.location.href='cart.html'">Shop now</button>
+                        <button class="btn btn-customize">Customize</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">NEW</div>
+                    <div class="product-image">
+                        <img src="image/image 21.png" alt="Shadow Box Frame">
+                    </div>
+                    <h3>Shadow Box Frame</h3>
+                    <p class="price">Rs 1000 For Package</p>
+                    <div class="product-buttons">
+                        <button class="btn btn-shop" onclick="window.location.href='cart.html'">Shop now</button>
+                        <button class="btn btn-customize">Customize</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">NEW</div>
+                    <div class="product-image">
+                        <img src="image/image 22.png" alt="Subscription Box">
+                    </div>
+                    <h3>Subscription Box</h3>
+                    <p class="price">Rs 1000 For Package</p>
+                    <div class="product-buttons">
+                        <button class="btn btn-shop" onclick="window.location.href='cart.html'">Shop now</button>
+                        <button class="btn btn-customize">Customize</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">NEW</div>
+                    <div class="product-image">
+                        <img src="image/image 23.png" alt="Framed Artwork">
+                    </div>
+                    <h3>Framed Artwork</h3>
+                    <p class="price">Rs 1000 For Package</p>
+                    <div class="product-buttons">
+                        <button class="btn btn-shop" onclick="window.location.href='cart.html'">Shop now</button>
+                        <button class="btn btn-customize">Customize</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">NEW</div>
+                    <div class="product-image">
+                        <img src="image/image 24.png" alt="Rose Basket">
+                    </div>
+                    <h3>Rose Basket</h3>
+                    <p class="price">Rs 1000 For Package</p>
+                    <div class="product-buttons">
+                        <button class="btn btn-shop" onclick="window.location.href='cart.html'">Shop now</button>
+                        <button class="btn btn-customize">Customize</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">NEW</div>
+                    <div class="product-image">
+                        <img src="image/image 25.png" alt="Toy Box">
+                    </div>
+                    <h3>Toy Box</h3>
+                    <p class="price">Rs 1000 For Package</p>
+                    <div class="product-buttons">
+                        <button class="btn btn-shop" onclick="window.location.href='cart.html'">Shop now</button>
+                        <button class="btn btn-customize">Customize</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">NEW</div>
+                    <div class="product-image">
+                        <img src="image/image 26.png" alt="Stationery Set">
+                    </div>
+                    <h3>Stationery Set</h3>
+                    <p class="price">Rs 1000 For Package</p>
+                    <div class="product-buttons">
+                        <button class="btn btn-shop" onclick="window.location.href='cart.html'">Shop now</button>
+                        <button class="btn btn-customize">Customize</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">NEW</div>
+                    <div class="product-image">
+                        <img src="image/image 27.png" alt="COOKING SQUAD T-Shirt">
+                    </div>
+                    <h3>COOKING SQUAD T-Shirt</h3>
+                    <p class="price">Rs 1000 For Package</p>
+                    <div class="product-buttons">
+                        <button class="btn btn-shop" onclick="window.location.href='cart.html'">Shop now</button>
+                        <button class="btn btn-customize">Customize</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">NEW</div>
+                    <div class="product-image">
+                        <img src="image/image 15.png" alt="Fairy Light Frame">
+                    </div>
+                    <h3>Fairy Light Frame</h3>
+                    <p class="price">Rs 1000 For Package</p>
+                    <div class="product-buttons">
+                        <button class="btn btn-shop" onclick="window.location.href='cart.html'">Shop now</button>
+                        <button class="btn btn-customize">Customize</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">NEW</div>
+                    <div class="product-image">
+                        <img src="image/image 18.png" alt="Photo Clock">
+                    </div>
+                    <h3>Photo Clock</h3>
+                    <p class="price">Rs 1000 For Package</p>
+                    <div class="product-buttons">
+                        <button class="btn btn-shop" onclick="window.location.href='cart.html'">Shop now</button>
+                        <button class="btn btn-customize">Customize</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge">NEW</div>
+                    <div class="product-image">
+                        <img src="image/image 19.png" alt="Family Photo Frame">
+                    </div>
+                    <h3>Family Photo Frame</h3>
+                    <p class="price">Rs 1000 For Package</p>
+                    <div class="product-buttons">
+                        <button class="btn btn-shop" onclick="window.location.href='cart.html'">Shop now</button>
+                        <button class="btn btn-customize">Customize</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-circle">
+                        <div class="gift-icon">🎁</div>
+                    </div>
+                    <span class="logo-text">Vibey Gift</span>
+                </div>
+                <div class="footer-columns">
+                    <div class="footer-column">
+                        <h4>Customer service</h4>
+                        <ul>
+                            <li><a href="#">My Account</a></li>
+                            <li><a href="#">Checkup</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Return</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="about.html">About us</a></li>
+                            <li><a href="blogs.html">Blogs</a></li>
+                            <li><a href="contact.html">Contact us</a></li>
+                            <li><a href="#">Career</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Our Information</h4>
+                        <ul>
+                            <li><a href="#">Privacy</a></li>
+                            <li><a href="#">Terms & Condition</a></li>
+                            <li><a href="#">Customer Feed back</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contact Details</h4>
+                        <ul>
+                            <li>Mobile: 123-456-789</li>
+                            <li>Email: Vibeygif@gmail.com</li>
+                            <li>Address: 12, north city-001</li>
+                        </ul>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon">💬</a>
+                            <a href="#" class="social-icon">📘</a>
+                            <a href="#" class="social-icon">📷</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2005 vibey.co. All rights reserved.</p>
+                <p>Terms & Conditions | Privacy Policy</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

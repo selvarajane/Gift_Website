@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibey Giftoy - Payment Selection</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo-section">
+                    <div class="logo-circle">
+                        <div class="gift-icon">🎁</div>
+                    </div>
+                    <span class="logo-text">Vibey Giftoy</span>
+                </a>
+                <nav class="nav-menu">
+                    <a href="index.html">Home</a>
+                    <a href="categories.html">Categories</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="blogs.html">Blogs</a>
+                    <a href="contact.html">Contact us</a>
+                    <a href="about.html">About us</a>
+                </nav>
+                <div class="header-icons">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search">
+                        <span class="search-icon">🔍</span>
+                    </div>
+                    <div class="user-menu-container">
+                        <img style="width: 40px; height: 40px; border-radius: 50%;" src="image/Photo by Clem Onojeghuo.png" alt="">
+                        <div class="user-dropdown" id="userDropdown">
+                            <div class="user-profile-header">
+                                <div class="user-profile-pic">👤</div>
+                            </div>
+                            <h3 class="dropdown-title">My Accounts</h3>
+                            <div class="dropdown-separator"></div>
+                            <div class="dropdown-menu-items">
+                                <a href="#" class="dropdown-item">Account Information</a>
+                                <a href="#" class="dropdown-item">My order</a>
+                                <a href="track-order.html" class="dropdown-item">Tracking order</a>
+                                <a href="#" class="dropdown-item">Password Manager</a>
+                                <a href="#" class="dropdown-item">Logout</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="icon-btn heart-icon">❤️</div>
+                    <div class="icon-btn cart-icon">
+                        🛒
+                        <span class="cart-count">0</span>
+                    </div>
+                    <div class="icon-btn bell-icon">🔔</div>
+                </div>
+                <div class="mobile-menu-toggle">☰</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Payment Section -->
+    <section class="payment-section">
+        <div class="container">
+            <h1 class="payment-title">Payment Selection</h1>
+            
+            <div class="payment-layout">
+                <!-- Left Side -->
+                <div class="payment-left">
+                    <div class="payment-product-card">
+                        <div class="payment-product-image">
+                            <div class="payment-frame-display">
+                                <div class="payment-photo">👧</div>
+                                <div class="payment-birthday-text">Happy Birthday</div>
+                            </div>
+                        </div>
+                        <div class="payment-product-info">
+                            <h3>The Picture Frame set</h3>
+                            <p class="payment-date">22 August 2025</p>
+                            <p class="payment-price">₹1000</p>
+                        </div>
+                    </div>
+
+                    <div class="order-summary-card payment-summary">
+                        <h2 class="summary-title">Order Summary</h2>
+                        <div class="summary-row">
+                            <span>Items:</span>
+                            <span>1</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Subtotal:</span>
+                            <span>Rs.1200</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping:</span>
+                            <span>Rs.00.0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Taxes:</span>
+                            <span>Rs.00.0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Coupon Discount:</span>
+                            <span>Rs.200</span>
+                        </div>
+                        <div class="summary-row total-row">
+                            <span>Total:</span>
+                            <span class="total-price">₹1000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side -->
+                <div class="payment-right">
+                    <div class="payment-methods">
+                        <h3 class="payment-methods-title">Select Payment Method</h3>
+                        <div class="payment-options">
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="googlepay">
+                                <div class="payment-logo googlepay">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Pay.svg/512px-Google_Pay.svg.png" alt="Google Pay" class="payment-logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span style="display:none;">G Pay</span>
+                                </div>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="phonepe">
+                                <div class="payment-logo phonepe">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/PhonePe_Logo.svg/512px-PhonePe_Logo.svg.png" alt="PhonePe" class="payment-logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span style="display:none;">PhonePe</span>
+                                </div>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="paytm">
+                                <div class="payment-logo paytm">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Paytm_Logo_%28standalone%29.svg/512px-Paytm_Logo_%28standalone%29.svg.png" alt="Paytm" class="payment-logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                                    <span style="display:none;">Paytm</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="upi-form-container">
+                        <div class="upi-form">
+                            <div class="form-group">
+                                <label>Name:</label>
+                                <input type="text" placeholder="Enter your name">
+                            </div>
+                            <div class="form-group">
+                                <label>Enter UPI ID</label>
+                                <input type="text" placeholder="Enter UPI ID">
+                            </div>
+                            <button class="btn btn-proceed" onclick="window.location.href='order-summary.html'">Proceed</button>
+                        </div>
+                        <div class="googlepay-large-logo">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Pay.svg/512px-Google_Pay.svg.png" alt="Google Pay" class="gpay-large-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                            <span style="display:none;" class="gpay-fallback">G Pay</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="payment-product-detail">
+                <div class="detail-frame-display">
+                    <div class="detail-photos-grid">
+                        <div class="detail-photo">👧</div>
+                        <div class="detail-photo">👦</div>
+                        <div class="detail-photo">👧</div>
+                        <div class="detail-photo">👨</div>
+                    </div>
+                    <div class="detail-birthday-text">Happy Birthday</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-circle">
+                        <div class="gift-icon">🎁</div>
+                    </div>
+                    <span class="logo-text">Vibey Giftoy</span>
+                </div>
+                <div class="footer-columns">
+                    <div class="footer-column">
+                        <h4>Customer service</h4>
+                        <ul>
+                            <li><a href="#">My Account</a></li>
+                            <li><a href="#">Checkup</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Return</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="about.html">About us</a></li>
+                            <li><a href="blogs.html">Blogs</a></li>
+                            <li><a href="contact.html">Contact us</a></li>
+                            <li><a href="#">Career</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Our Information</h4>
+                        <ul>
+                            <li><a href="#">Privacy</a></li>
+                            <li><a href="#">Terms & Condition</a></li>
+                            <li><a href="#">Customer Feed back</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contact Details</h4>
+                        <ul>
+                            <li>Mobile: 123-456-789</li>
+                            <li>Email_Vibeygif@gmail.com</li>
+                            <li>Address: 12, north city-001</li>
+                        </ul>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon">💬</a>
+                            <a href="#" class="social-icon">📘</a>
+                            <a href="#" class="social-icon">📷</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Giftey. co. All rights reserved.</p>
+                <p>Terms & Conditions | Privacy Policy</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

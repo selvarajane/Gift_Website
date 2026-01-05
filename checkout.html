@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibey Gift - Checkout</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo-section">
+                    <div class="logo-circle">
+                        <div class="gift-icon">🎁</div>
+                    </div>
+                    <span class="logo-text">Vibey Gift</span>
+                </a>
+                <nav class="nav-menu">
+                    <a href="index.html">Home</a>
+                    <a href="categories.html">Categories</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="blogs.html">Blogs</a>
+                    <a href="contact.html">Contact us</a>
+                    <a href="about.html">About us</a>
+                </nav>
+                <div class="header-icons">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search">
+                        <span class="search-icon">🔍</span>
+                    </div>
+                    <div class="user-menu-container">
+                        <img style="width: 40px; height: 40px; border-radius: 50%;" src="image/Photo by Clem Onojeghuo.png" alt="">
+                        <div class="user-dropdown" id="userDropdown">
+                            <div class="user-profile-header">
+                                <div class="user-profile-pic">👤</div>
+                            </div>
+                            <h3 class="dropdown-title">My Accounts</h3>
+                            <div class="dropdown-separator"></div>
+                            <div class="dropdown-menu-items">
+                                <a href="#" class="dropdown-item">Account Information</a>
+                                <a href="#" class="dropdown-item">My order</a>
+                                <a href="track-order.html" class="dropdown-item">Tracking order</a>
+                                <a href="#" class="dropdown-item">Password Manager</a>
+                                <a href="#" class="dropdown-item">Logout</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="icon-btn heart-icon">❤️</div>
+                    <div class="icon-btn cart-icon">
+                        🛒
+                        <span class="cart-count">0</span>
+                    </div>
+                    <div class="icon-btn bell-icon">🔔</div>
+                </div>
+                <div class="mobile-menu-toggle">☰</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Checkout Section -->
+    <section class="checkout-section">
+        <div class="container">
+            <div class="checkout-layout">
+                <!-- Left Panel - Billing Details -->
+                <div class="billing-details-panel">
+                    <h2 class="billing-title">Billing Details</h2>
+                    <form class="billing-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>First Name*</label>
+                                <input type="text" placeholder="Ex.john" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Last Name*</label>
+                                <input type="text" placeholder="Ex.Doe" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Country*</label>
+                            <select required>
+                                <option>Select Country</option>
+                                <option>India</option>
+                                <option>USA</option>
+                                <option>UK</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Street Address*</label>
+                            <input type="text" placeholder="Enter Street Address" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>City*</label>
+                                <select required>
+                                    <option>Select City</option>
+                                    <option>Mumbai</option>
+                                    <option>Delhi</option>
+                                    <option>Bangalore</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>State*</label>
+                                <select required>
+                                    <option>Select State</option>
+                                    <option>Maharashtra</option>
+                                    <option>Delhi</option>
+                                    <option>Karnataka</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Zip Code*</label>
+                            <select required>
+                                <option>Select Zipcode</option>
+                                <option>400001</option>
+                                <option>110001</option>
+                                <option>560001</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone*</label>
+                            <input type="tel" placeholder="Enter Phone number" required>
+                        </div>
+                        <div class="form-group">
+                            <label>E-Mail*</label>
+                            <input type="email" placeholder="Enter E-mail Id" required>
+                        </div>
+                        <div class="delivery-address-section">
+                            <h3>Delivery Address</h3>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="delivery" value="different">
+                                    Use a different billing address
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="delivery" value="same" checked>
+                                    Same as shipping address
+                                </label>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Right Panel - Order Summary -->
+                <div class="checkout-summary-panel">
+                    <div class="order-summary-card">
+                        <h2 class="summary-title">Order Summary</h2>
+                        <div class="summary-row">
+                            <span>Items:</span>
+                            <span>1</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Subtotal:</span>
+                            <span>Rs.1200</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping:</span>
+                            <span>Rs.00.0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Taxes:</span>
+                            <span>Rs.00.0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Coupon Discount:</span>
+                            <span>Rs.200</span>
+                        </div>
+                        <div class="summary-row total-row">
+                            <span>Total:</span>
+                            <span class="total-price">₹1000</span>
+                        </div>
+                        <button class="btn btn-proceed-pay" onclick="window.location.href='payment.html'">Proceed to pay</button>
+                    </div>
+                    <div class="checkout-product-preview">
+                        <div class="preview-frame-display">
+                            <div class="preview-photos-grid">
+                                <div class="preview-photo">👩</div>
+                                <div class="preview-photo">👦</div>
+                                <div class="preview-photo">👧</div>
+                                <div class="preview-photo">👨</div>
+                            </div>
+                            <div class="preview-birthday-text">Happy Birthday</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-circle">
+                        <div class="gift-icon">🎁</div>
+                    </div>
+                    <span class="logo-text">Vibey Gift</span>
+                </div>
+                <div class="footer-columns">
+                    <div class="footer-column">
+                        <h4>Customer service</h4>
+                        <ul>
+                            <li><a href="#">My Account</a></li>
+                            <li><a href="#">Checkup</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Return</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="about.html">About us</a></li>
+                            <li><a href="blogs.html">Blogs</a></li>
+                            <li><a href="contact.html">Contact us</a></li>
+                            <li><a href="#">Career</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Our Information</h4>
+                        <ul>
+                            <li><a href="#">Privacy</a></li>
+                            <li><a href="#">Terms & Condition</a></li>
+                            <li><a href="#">Customer Feed back</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contact Details</h4>
+                        <ul>
+                            <li>Mobile: 123-456-789</li>
+                            <li>Email_Vibeygif@gmail.com</li>
+                            <li>Address: 12,north city-001</li>
+                        </ul>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon">💬</a>
+                            <a href="#" class="social-icon">📘</a>
+                            <a href="#" class="social-icon">📷</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>©2025 Giftey. co. All rights reserved.</p>
+                <p>Terms & Conditions | Privacy Policy</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
